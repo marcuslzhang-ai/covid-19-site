@@ -53,7 +53,7 @@
               text: "COVID-19 Cases per State", 
               font: {
                 size: 35,
-                family: 'serif',
+                family: 'Times New Roman',
                 weight: 'bold',
               }
             },
@@ -62,7 +62,7 @@
                 color: '#000000',
                 display: true,
                 font: {
-                  family: 'serif',
+                  family: 'Times New Roman',
                   size: 17
                 }
               }
