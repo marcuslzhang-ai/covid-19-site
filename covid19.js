@@ -66,6 +66,16 @@
                   size: 17
                 }
               }
+            }, 
+            scales: {
+              x: {
+                tickColor: 'black'
+              },
+              y: {
+                ticks: {
+                  tickColor: 'black'
+                }
+              }
             }
           }
         }
@@ -73,8 +83,8 @@
       const average = Math.round(positive.reduce((sum, value) => sum + value, 0) / positive.length);
       const hosp = Math.round(hospitalized.reduce((sum, value) => sum + value, 0) / positive.length);
       console.log(average);
-      document.getElementById('average').innerHTML = `Average positive cases per state: <br> <strong> ${average.toLocaleString()} </strong>`;
-      document.getElementById('average2').innerHTML = `Average cases per state currently hospitalized: <br> <strong> ${hosp.toLocaleString()} </strong>`;
+      document.getElementById('average').innerHTML = `Average of Positive Cases: <br> <strong> ${average.toLocaleString()} </strong>`;
+      document.getElementById('average2').innerHTML = `Average of Currently Hospitalized: <br> <strong> ${hosp.toLocaleString()} </strong>`;
     }
 
 getData()
